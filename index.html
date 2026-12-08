@@ -1,0 +1,73 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>赵苗豆 · Portfolio</title><link rel="stylesheet" href="style.css"></head>
+<body><div id="sky"><div id="cover-light" aria-hidden="true"></div></div><canvas id="scene" aria-label="折纸作品集，滚动或用方向键浏览"></canvas><div id="grain"></div>
+<header><button data-to="0" id="home"><svg viewBox="0 0 54 40" width="38" fill="currentColor"><path d="M0 11 10 8 26 23 54 2 32 30 29 39 9 13Z"/><path d="M13 0 28 19 21 15Z M31 19 32 8 37 14Z" opacity=".65"/></svg>赵苗豆</button><nav><button data-to="4">影像</button><button id="archive-link">档案</button></nav></header>
+<div id="title" aria-label="Portfolio"></div>
+<aside id="story"><small></small><h2></h2><strong></strong><p></p></aside>
+<div id="screening-light" aria-hidden="true"></div>
+<section id="screening" aria-label="长视频放映" hidden>
+ <button id="screening-play" type="button" aria-label="播放《海底捞是瓦的新地图？》">
+  <img alt="" draggable="false"><video muted playsinline preload="none" aria-hidden="true"></video>
+  <span class="screening-play-icon" aria-hidden="true">▶</span>
+ </button>
+ <div class="screening-caption">
+  <h2>《海底捞是瓦的新地图？》</h2>
+  <p>海底捞 × 无畏契约创意短片 <span>70s</span></p>
+  <div class="screening-actions">悬停静音预览 · 点击播放</div>
+ </div>
+</section>
+<div id="exhibit-backing" aria-hidden="true"></div>
+<section id="production" class="scroll-exhibit film-exhibit" aria-labelledby="production-title" hidden>
+ <h2 id="production-title" class="thread-heading">从分镜到成片</h2>
+ <div class="exhibit-pair paper-surface">
+  <figure><img data-proof="production-canvas.webp" alt="原始制作画布，人物、分镜、场景与特效参考连到右侧的视频生成结果"><figcaption>制作画布</figcaption></figure>
+  <figure><img id="production-prompt" alt="英文 Prompt 结构，包含角色参考、创意概述、镜头、动作、台词和灯光"><figcaption>Prompt 结构</figcaption></figure>
+ </div>
+</section>
+<section id="evidence" class="scroll-exhibit ads-exhibit" aria-labelledby="evidence-title" hidden>
+ <h2 id="evidence-title" class="thread-heading">素材沉淀</h2>
+ <div class="exhibit-groups paper-surface">
+  <section class="exhibit-group" aria-labelledby="formula-title">
+   <h3 id="formula-title">创意公式</h3>
+   <figure><img data-proof="evidence-framework.jpg" alt="创意方法论，A 面在开头抛出问题，B 面用游戏玩法解决"><figcaption>创意框架与视觉钩子</figcaption></figure>
+   <figure><img data-proof="evidence-patterns.jpg" alt="可复用的三段升级、连锁反应和名场面复刻结构"><figcaption>可复用的情节结构</figcaption></figure>
+  </section>
+  <section class="exhibit-group" aria-labelledby="edit-title">
+   <h3 id="edit-title">承接与镜头</h3>
+   <figure><img data-proof="evidence-handoff.jpg" alt="B 面承接的工具视角、因果衔接、题材视觉及关键资产复刻"><figcaption>A 面到 B 面的承接方式</figcaption></figure>
+   <figure><img data-proof="evidence-camera.jpg" alt="侧面、正面、背后跟拍及越肩镜头的 Prompt 模板"><figcaption>镜头调度模板</figcaption></figure>
+  </section>
+  <section class="exhibit-group" aria-labelledby="reuse-title">
+   <h3 id="reuse-title">Prompt 与入库</h3>
+   <figure><img data-proof="evidence-prompts.jpg" alt="角色生成、道具合成、场景和情绪的可复用 Prompt 模板"><figcaption>角色、道具与场景 Prompt</figcaption></figure>
+   <figure><img data-proof="evidence-pipeline.jpg" alt="素材库的找参考、素材入库和管理进度流程"><figcaption>素材入库与制作进度</figcaption></figure>
+  </section>
+ </div>
+</section>
+<div id="reel-controls" hidden aria-label="买量素材轮播">
+<p>已上线测试素材，已脱敏</p>
+<div class="reel-navigation">
+<button id="reel-prev" type="button" aria-label="上一支买量视频">←</button>
+<span id="reel-count" aria-live="polite">1 / 3</span>
+<button id="reel-next" type="button" aria-label="下一支买量视频">→</button>
+</div>
+</div>
+<footer><div id="number">01　/　04</div><button id="next" aria-label="继续滚动"><b></b><span>滚动探索</span></button><div id="track"><div></div></div></footer>
+<section id="wall" aria-labelledby="wall-title" hidden>
+ <div class="archive-heading">
+  <button id="archive-prev" type="button" aria-label="上一个档案类别">←</button>
+  <h1 id="wall-title" class="thread-heading"></h1>
+  <button id="archive-next" type="button" aria-label="下一个档案类别">→</button>
+ </div>
+ <div id="grid" role="region" aria-label="档案作品" tabindex="0">
+  <div class="archive-view">
+   <div id="archive-deck"></div>
+   <div class="archive-card-info">
+    <div class="archive-current" aria-live="polite"><h2 id="archive-project-name"></h2><p id="archive-card-label"></p></div>
+    <div class="archive-scroll"><span>滚动切换</span><span id="archive-page-counter"></span></div>
+   </div>
+  </div>
+  <div id="archive-scroll-space" aria-hidden="true"></div>
+ </div>
+</section>
+<div id="media" hidden><video controls playsinline></video></div><button id="close" hidden aria-label="关闭">×</button><div id="load"><i></i><small>P O R T F O L I O</small></div>
+<script src="three.min.js"></script><script src="images.js"></script><script src="cover-lettering.js"></script><script src="screening.js"></script><script src="main.js"></script></body></html>
